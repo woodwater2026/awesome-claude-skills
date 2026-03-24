@@ -132,6 +132,7 @@ _More community skills coming soon! Submit a PR to add your skill._
 
 ### Tools
 
+- **[Skill Tree](https://github.com/woodwater2026/skill-tree)** - Security-first directory for Claude Code / AI agent skills with structured catalog data, taxonomy, and audit summaries for reviewing permissions and risk before installation
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
 
 ## ✏️ Creating Your First Skill
